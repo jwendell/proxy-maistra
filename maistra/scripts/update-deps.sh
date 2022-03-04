@@ -101,7 +101,7 @@ function run_bazel() {
   bazel --output_base="${OUTPUT_BASE}" fetch //... || true
 
   # For some reason the command above does not fetch emscripten, so, fetch it manually
-  bazel --output_base="${OUTPUT_BASE}" fetch @emscripten_toolchain//...
+  bazel --output_base="${OUTPUT_BASE}" fetch @emscripten_toolchain//... || true
 }
 
 function main() {

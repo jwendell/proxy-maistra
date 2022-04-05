@@ -39,13 +39,13 @@ new_local_repository(
 #
 # Note: this is needed by release builder to resolve envoy dep sha to tag.
 # Commit date: 2022-03-19
-ENVOY_SHA = "833fdf6a7ee102faab6165d0b03a395f660fbacc"
+ENVOY_SHA = "12b4f6069f54c93a4f9f66b1c20f363c050e25a9"
 
-ENVOY_SHA256 = "0a9c2d55c961209bd76272fdfc89f08f1a24858bc2b7b80918bfa40899bff389"
+ENVOY_SHA256 = "06d723fc3ec0a962e84c428256b09cd7aa288183acf43ff053d738a5eb6fc496"
 
-ENVOY_ORG = "maistra"
+ENVOY_ORG = "jwendell"
 
-ENVOY_REPO = "envoy"
+ENVOY_REPO = "envoy-1"
 
 # To override with local envoy, just pass `--override_repository=envoy=/PATH/TO/ENVOY` to Bazel or
 # persist the option in `user.bazelrc`.

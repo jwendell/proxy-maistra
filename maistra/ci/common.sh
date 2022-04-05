@@ -7,18 +7,20 @@ fi
 export ARCH
 
 COMMON_FLAGS="\
-    --incompatible_linkopts_to_linklibs \
     --config=release \
     --config=${ARCH} \
-    --local_ram_resources=12288 \
-    --local_cpu_resources=6 \
-    --jobs=3 \
+    --config=clang \
     --disk_cache=/bazel-cache \
     --@envoy//bazel:http3=false \
     --deleted_packages=@envoy//test/common/quic,@envoy//test/common/quic/platform \
     --verbose_failures \
-    --color=no \
 "
+
+    # --incompatible_linkopts_to_linklibs \
+    # --local_ram_resources=12288 \
+    # --local_cpu_resources=6 \
+    # --jobs=3 \
+    # --color=no \
 
 function bazel_build() {
   bazel build \
